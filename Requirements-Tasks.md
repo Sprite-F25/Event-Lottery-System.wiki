@@ -1,1 +1,92 @@
 Requirement and Tasks
+
+Part 2: DUE DATE: OCT 21, TUESDAY
+
+- [ ] MANDATORY ATTENDANCE!!!
+	- [ ] Text TA before the lab, should be in the discord with the TA 
+- [ ] Must Include Wiki page
+	- [ ] Everything must be included in the wiki
+		- [ ] No external links
+		- [ ] Anything that may need to be found in a project
+	- [ ] Links to files, pages etc. 
+	- [ ] Every member must answer three things
+		- [ ] What did you work on 
+			- [ ] I worked on this user story....I still need these features done... this part isn't working 
+		- [ ] What will you work on
+		- [ ] What issues did you face
+- [ ] 1. Product Backlog: 
+	- [ ] IN GITHUB PROJECTS
+	- [ ] This should be done first:
+		- [ ] Need to clarify all features
+		- [ ] Everyone needs to look at this and review it
+	- [ ] For each story point
+		- [ ] Estimate of size in story points 
+			- [ ] How much time/work each story would take
+			- [ ] Fibonacci Scale: 
+				- [ ] 1: Very small/trivial
+					- [ ] Ex. Minor Text Change, small UI tweak
+				- [ ] 2: Small
+					- [ ] Ex. Add a simple button/ static screen 
+				- [ ] 3: Moderate
+					- [ ] Ex. Create a form/dialog with input validation
+				- [ ] 5: Medium-large
+					- [ ] Ex. Add a feature with some logic and UI interaction
+				- [ ] 8: Large: 
+					- [ ] Ex. Multi screen 
+				- [ ] 13: Very large / uncertain
+					- [ ] Ex. Complex feature 
+				- [ ] 20+: Too big->split it
+		- [ ] Risk level of each story point
+			- [ ] How dependent each story is on another story
+			- [ ] Risk Level : Low, Medium, High
+				- [ ] Ex. This feature is required for a lot of other features to work -> Risk Level is High
+	- [ ] Which stories should be released for half-way point
+- [ ] 2. User Interface Mockups and Storyboard Sequences: 
+	- [ ] Use FIGMA
+		- [ ] Have a mockup which should have each page be in a line
+		- [ ] Explain each page with a comment below
+			- [ ] Show arrows between each button and page
+	- [ ] Diagram Layout of Main User Interface
+		- [ ] Diagram of Major Dialogs
+	- [ ] Storyboard Sequences
+		- [ ] Transitions between different states of the user interface
+		- [ ] User control + Input
+	- [ ] Include comments describing important elements
+	- [ ] Show all requirements are covered
+- [ ] 3. Object - Oriented Analysis 
+	- [ ] CRC Cards
+		- [ ] Classes
+		- [ ] Responsibilities
+		- [ ] Collaborators
+- [ ] 4.  Tool use
+	- [ ] Regular + Consistent use of Github
+	- [ ] Share files
+	- [ ] Project Deliverables
+	- [ ] Track Issues
+	- [ ] Manage Tasks
+
+Part 3: DUE DATE: NOV 7, FRIDAY
+- [ ] 1. Address TA Feedback
+- [ ] 2. Code Base of Prototype
+	- [ ] Coding Conventions Established
+	- [ ] Implement Half of the requirements
+	- [ ] Source code (Source Repository)
+- [ ] 3. Code Documentation
+	- [ ]  For each source code file
+		- [ ] Brief introductory comment
+		- [ ] Purpose/role within application or design pattern
+		- [ ] Currently outstanding issues
+	- [ ] Javadoc interface documentation for model classes + public methods
+- [ ] 4. Test Cases
+	- [ ] Runnable tests for model + control classes
+	- [ ] Intent tests for requirements you have done
+	- [ ] Test code in source repository
+- [ ] 5. Object-Oriented Design
+	- [ ] UML Class Diagram
+		- [ ] Key attributes
+		- [ ] Methods
+		- [ ] Notes as appropriate
+- [ ] 6. Product Backlog
+	- [ ] Update Product Backlog
+- [ ] 7. User Interface Mockups and Storyboard Sequences
+	- [ ] Update diagrams
