@@ -8,7 +8,8 @@ DUE DATE: OCT 21, TUESDAY
 	* Text TA before the lab, should be in the discord with the TA 
 * Must Include Wiki page
 	* Everything must be included in the wiki
-		* No external links, Anything that may need to be found in the project
+		* No external links
+                * Anything that may need to be found in the project
         * Links to files, pages etc. 
 * Every member must answer three things for each meeting
 	* What did you work on 
