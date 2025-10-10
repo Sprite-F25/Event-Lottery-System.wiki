@@ -4,6 +4,6 @@
 * [CMPUT 301: Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
 ## Project Part 2
-* [CMPUT301: Project Part 2 Page Requirements](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
+* [CMPUT 301: Project Part 2 Page Requirements](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 * [Requirements](Part-2-Requirements)
 * [Figma: Interface Mockup](https://www.figma.com/design/6h8rqSEeiqKzDKz3Bo6GlK/Sprite-Event-Lottery-System?node-id=0-1&t=beUTA3mGzAQi7anj-1)
