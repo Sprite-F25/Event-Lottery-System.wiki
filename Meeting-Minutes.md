@@ -2,9 +2,11 @@
 ### What We've Been Working On
 - Naima: Edited product backlog
 - Angelo: Migrating User stories into backlog 
+- Zenon: Catch-up on backlog/User stories (was away Sunday for meeting)
 ### What's Next
 - Naima: Working on UI mockups
 - Angelo: UI draft
+- Zenon: UI mockup
 ### Questions We Have
 - Does the organizer send notifications to the users or does the system handle this?
 
