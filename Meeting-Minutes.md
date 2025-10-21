@@ -1,4 +1,4 @@
-# Meeting Minutes 1
+# Meeting Minutes 1 - October 16, 2025
 ### What We've Been Working On
 - Naima: Edited product backlog
 ### What's Next
