@@ -1,4 +1,0 @@
-# Descriptions
-# User
-# Organizer
-# Administrator
