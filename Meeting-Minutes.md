@@ -2,6 +2,7 @@
 ### What We've Been Working On
 - Naima: Edited product backlog
 - Angelo: Migrating User stories into backlog 
+- Danielle: Started UI mockup
 - Zenon: Catch-up on backlog/User stories (was away Sunday for meeting)
 ### What's Next
 - Naima: Working on UI mockups
