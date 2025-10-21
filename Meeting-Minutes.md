@@ -1,4 +1,4 @@
-# Meeting Minutes 1 - October 16, 2025
+# Meeting Minutes - October 16, 2025
 ### What We've Been Working On
 - Naima: Edited product backlog
 ### What's Next
@@ -6,4 +6,4 @@
 ### Questions We Have
 - Does the organizer send notifications to the users or does the system handle this?
 
-# Meeting Minutes 2
+# Meeting Minutes - October 23, 2025
