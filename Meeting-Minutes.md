@@ -12,3 +12,7 @@
 - Does the organizer send notifications to the users or does the system handle this?
 
 # Meeting Minutes - October 23, 2025
+### What We've Been Working On
+### What's Next
+### Questions We Have
+- Is having a separate Manage Images page necessary for admins? They can view images when they scroll through events anyway.
