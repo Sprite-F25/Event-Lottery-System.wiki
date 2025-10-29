@@ -23,4 +23,6 @@
 ### What We've Been Working On
 ### What's Next
 ### Questions We Have
-- Naima: How should we handle in-app images (for events for ex) - with Bitmaps, URIs or store them in res/drawable?
+- Naima: 
+    - How should we handle in-app images (for events for ex) - with Bitmaps, URIs or store them in res/drawable?
+    - Diff between US 02.05.01 and US 02.07.02
