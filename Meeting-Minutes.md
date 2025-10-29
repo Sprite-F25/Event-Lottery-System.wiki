@@ -13,6 +13,14 @@
 
 # Meeting Minutes - October 23, 2025
 ### What We've Been Working On
+- Naima: UI mockups
 ### What's Next
+- Naima: EventsList UI and Events class
 ### Questions We Have
 - Is having a separate Manage Images page necessary for admins? They can view images when they scroll through events anyway.
+
+# Meeting Minutes - October 30, 2025
+### What We've Been Working On
+### What's Next
+### Questions We Have
+- Naima: How should we handle in-app images (for events for ex) - with Bitmaps, URIs or store them in res/drawable?
