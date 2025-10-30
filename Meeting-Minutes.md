@@ -25,7 +25,12 @@
 ### What We've Been Working On
 * Danielle:
   * Making the frontend of the event screens
+*Angelo:
+  * Discussed UI and backend implementation
 ### What's Next
+*Angelo:
+  * Implementing Backend and connecting it to the UI
+
 ### Questions We Have
 - Naima: 
     - How should we handle in-app images (for events for ex) - with Bitmaps, URIs or store them in res/drawable?
