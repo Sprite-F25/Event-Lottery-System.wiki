@@ -14,6 +14,8 @@
 # Meeting Minutes - October 23, 2025
 ### What We've Been Working On
 - Naima: UI mockups
+- Danielle: UI Mockups
+  - Event Screens
 ### What's Next
 - Naima: EventsList UI and Events class
 ### Questions We Have
@@ -22,7 +24,7 @@
 # Meeting Minutes - October 30, 2025
 ### What We've Been Working On
 * Danielle:
-* * Making the frontend of the event screens
+  * Making the frontend of the event screens
 ### What's Next
 ### Questions We Have
 - Naima: 
