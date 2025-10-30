@@ -21,6 +21,8 @@
 
 # Meeting Minutes - October 30, 2025
 ### What We've Been Working On
+* Danielle:
+* * Making the frontend of the event screens
 ### What's Next
 ### Questions We Have
 - Naima: 
