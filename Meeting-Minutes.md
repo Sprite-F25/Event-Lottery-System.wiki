@@ -18,8 +18,9 @@
 ### What We've Been Working On
 - Naima: UI mockups
 - Danielle: UI Mockups
+   - Event Screens
 - Vanya: UI mockups
-  - Event Screens
+  - Filter, map and manage events (organizer and user screens)
 ### What's Next
 - Naima: EventsList UI and Events class
 ### Questions We Have
