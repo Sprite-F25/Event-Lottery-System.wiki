@@ -4,10 +4,13 @@
 - Angelo: Migrating User stories into backlog 
 - Danielle: Started UI mockup
 - Zenon: Catch-up on backlog/User stories (was away Sunday for meeting)
+- Vanya: Migrated and edited user stories into backlog
+
 ### What's Next
 - Naima: Working on UI mockups
 - Angelo: UI draft
 - Zenon: UI mockup
+- Vanya: working on UI mockups
 ### Questions We Have
 - Does the organizer send notifications to the users or does the system handle this?
 
@@ -15,6 +18,7 @@
 ### What We've Been Working On
 - Naima: UI mockups
 - Danielle: UI Mockups
+- Vanya: UI mockups
   - Event Screens
 ### What's Next
 - Naima: EventsList UI and Events class
@@ -25,6 +29,8 @@
 ### What We've Been Working On
 * Danielle:
   * Making the frontend of the event screens
+* Vanya:
+  * Making the frontend for filter and notification screens
 *Angelo:
   * Discussed UI and backend implementation
 ### What's Next
