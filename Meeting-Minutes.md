@@ -68,5 +68,3 @@
 *Zenon:
   * UI mockup update, creating tests for UI, fixing delete user bug
 ### Questions We Have
-*Angelo:
-  * 
