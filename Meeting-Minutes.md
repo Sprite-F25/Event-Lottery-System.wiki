@@ -21,10 +21,12 @@
    - Event Screens
 - Vanya: UI mockups
   - Filter, map and manage events (organizer and user screens)
+
 - Zenon: UI mockups
   - Profile and manage users
 ### What's Next
 - Naima: EventsList UI and Events class
+
 - Zenon: Profile UI and manage users UI
 ### Questions We Have
 - Is having a separate Manage Images page necessary for admins? They can view images when they scroll through events anyway.
@@ -37,11 +39,13 @@
   * Making the frontend for filter and notification screens
 *Angelo:
   * Discussed UI and backend implementation
+
 *Zenon:
   * Finished xml for profile, profile pop-up and manage users
 ### What's Next
 *Angelo:
   * Implementing Backend and connecting it to the UI
+
 *Zenon:
   * Implementing Profile fragment
 
@@ -54,11 +58,13 @@
 ### What We've Been Working On
 *Angelo:
   * implementing user stories into project deliverable
+
 *Zenon:
   * ProfileFragment display, update and delete
 ### What's Next
 *Angelo:
   * UML, UI mockup update, creating tests for classes and UI
+
 *Zenon:
   * UI mockup update, creating tests for UI, fixing delete user bug
 ### Questions We Have
