@@ -52,6 +52,8 @@
   * Implementing Profile fragment
 - Naima:
   * Implementing lottery service functionality
+- Danielle:
+  * Implementing event creation and event preview screens
 
 ### Questions We Have
 - Naima: 
@@ -66,6 +68,8 @@
   * ProfileFragment display, update and delete
 -  Naima:
   * ViewEntrant + lottery functionality and Events list classes
+- Danielle:
+  * Event creation, and event preview functionality 
 ### What's Next
 - Angelo:
   * UML, UI mockup update, creating tests for classes and UI
@@ -73,4 +77,6 @@
   * UML, UI mockup update, creating tests for classes and UI
 - Zenon:
   * UI mockup update, creating tests for UI, fixing delete user bug
+- Danielle:
+  * UML and UI mockup updates for event screens
 ### Questions We Have
