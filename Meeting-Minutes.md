@@ -45,7 +45,7 @@
 
 
 
-# Meeting Minutes - October 30, 2025
+# Meeting Minutes - November 6, 2025
 ### What We've Been Working On
 *Angelo:
   * implementing user stories into project deliverable
