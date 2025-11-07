@@ -13,4 +13,4 @@
 * [CRC Cards](https://github.com/Sprite-F25/Sprite-EventLotterySystem/blob/21f9c718f5f78ad71e5b7e79730ea736765f5f42/ObjectOrientedAnalysis.pdf)
 
 ## Project Part 3
-* [UML Diagram]()
+* [UML Diagram](https://github.com/Sprite-F25/Sprite-EventLotterySystem/wiki/UML-Diagram)
