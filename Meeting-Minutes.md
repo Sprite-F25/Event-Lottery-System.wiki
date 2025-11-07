@@ -39,6 +39,9 @@
   * Making the frontend for filter and notification screens
 *Angelo:
   * Discussed UI and backend implementation
+* Naima:
+  * Front end for ViewEntrants and EventsList pages
+
 
 *Zenon:
   * Finished xml for profile, profile pop-up and manage users
@@ -48,6 +51,8 @@
 
 *Zenon:
   * Implementing Profile fragment
+* Naima:
+  * Implementing lottery service functionality
 
 ### Questions We Have
 - Naima: 
@@ -61,8 +66,13 @@
 
 *Zenon:
   * ProfileFragment display, update and delete
+
+* Naima:
+  * ViewEntrant + lottery functionality and Events list classes
 ### What's Next
 *Angelo:
+  * UML, UI mockup update, creating tests for classes and UI
+* Naima:
   * UML, UI mockup update, creating tests for classes and UI
 
 *Zenon:
