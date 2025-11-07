@@ -42,3 +42,17 @@
 - Naima: 
     - How should we handle in-app images (for events for ex) - with Bitmaps, URIs or store them in res/drawable?
     - Diff between US 02.05.01 and US 02.07.02
+
+
+
+# Meeting Minutes - October 30, 2025
+### What We've Been Working On
+*Angelo:
+  * implementing user stories into project deliverable
+### What's Next
+*Angelo:
+  * UML, UI mockup update, creating tests for classes and UI
+
+### Questions We Have
+*Angelo:
+  * 
