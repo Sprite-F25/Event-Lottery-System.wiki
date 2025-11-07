@@ -33,25 +33,24 @@
 
 # Meeting Minutes - October 30, 2025
 ### What We've Been Working On
-* Danielle:
+- Danielle:
   * Making the frontend of the event screens
-* Vanya:
+- Vanya:
   * Making the frontend for filter and notification screens
-*Angelo:
+- Angelo:
   * Discussed UI and backend implementation
-* Naima:
+- Naima:
   * Front end for ViewEntrants and EventsList pages
 
 
-*Zenon:
+- Zenon:
   * Finished xml for profile, profile pop-up and manage users
 ### What's Next
-*Angelo:
+- Angelo:
   * Implementing Backend and connecting it to the UI
-
-*Zenon:
+- Zenon:
   * Implementing Profile fragment
-* Naima:
+- Naima:
   * Implementing lottery service functionality
 
 ### Questions We Have
@@ -61,20 +60,17 @@
 
 # Meeting Minutes - November 6, 2025
 ### What We've Been Working On
-*Angelo:
+- Angelo:
   * implementing user stories into project deliverable
-
-*Zenon:
+- Zenon:
   * ProfileFragment display, update and delete
-
-* Naima:
+-  Naima:
   * ViewEntrant + lottery functionality and Events list classes
 ### What's Next
-*Angelo:
+- Angelo:
   * UML, UI mockup update, creating tests for classes and UI
-* Naima:
+- Naima:
   * UML, UI mockup update, creating tests for classes and UI
-
-*Zenon:
+- Zenon:
   * UI mockup update, creating tests for UI, fixing delete user bug
 ### Questions We Have
