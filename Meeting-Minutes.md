@@ -72,6 +72,9 @@
   * Event creation, and event preview functionality 
 - Samantha:
   * QR code UI screen, and Admin + Entrant + Organizer classes
+- Vanya:
+  * Filter screen UI, notification & item logs fragment
+  
 ### What's Next
 - Angelo:
   * UML, UI mockup update, creating tests for classes and UI
@@ -83,4 +86,6 @@
   * UML and UI mockup updates for event screens
 - Samantha:
   * UML, UI mockup updates 
+- Vanya:
+  * UML, UI mockup updates, creating test for classes and UI 
 ### Questions We Have
