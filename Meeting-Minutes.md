@@ -99,8 +99,8 @@
   * Polishing of code, ensuring no commented out code is present for part 4 and some bug fixes regarding nullpointer exceptions
 - Zenon:
   * 
--  Naima:
-  * 
+- Naima:
+  * Polishing of code
 - Danielle:
   *
 - Samantha:
@@ -112,7 +112,7 @@
 - Angelo:
   * completing remaining user stories, and creating test for them along with UML and UI updates 
 - Naima:
-  *
+  * Working on user stories: US 01.04.03, US 02.02.02, US 02.02.03
 - Zenon:
   *
 - Danielle:
