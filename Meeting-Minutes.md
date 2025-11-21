@@ -89,3 +89,37 @@
 - Vanya:
   * UML, UI mockup updates, creating test for classes and UI 
 ### Questions We Have
+
+
+
+
+# Meeting Minutes - November 20, 2025
+### What We've Been Working On
+- Angelo:
+  * Polishing of code, ensuring no commented out code is present for part 4 and some bug fixes regarding nullpointer exceptions
+- Zenon:
+  * 
+-  Naima:
+  * 
+- Danielle:
+  *
+- Samantha:
+  * 
+- Vanya:
+  * 
+  
+### What's Next
+- Angelo:
+  * completing remaining user stories, and creating test for them along with UML and UI updates 
+- Naima:
+  *
+- Zenon:
+  *
+- Danielle:
+  * 
+- Samantha:
+  * 
+- Vanya:
+  * 
+### Questions We Have
+
