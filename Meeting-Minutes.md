@@ -106,7 +106,7 @@
 - Samantha:
   * 
 - Vanya:
-  * 
+  * Polishing of code, ensuring no commented code is present 
   
 ### What's Next
 - Angelo:
@@ -120,6 +120,6 @@
 - Samantha:
   * 
 - Vanya:
-  * 
+  * Working on user stories: 01.06.01, 02.01.01, 02.01.04
 ### Questions We Have
 
