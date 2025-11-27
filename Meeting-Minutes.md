@@ -123,3 +123,34 @@
   * Working on user stories: 01.06.01, 02.01.01, 02.01.04
 ### Questions We Have
 
+
+# Meeting Minutes - November 27, 2025
+### What We've Been Working On
+- Angelo:
+  *
+- Zenon:
+  * 
+- Naima:
+  * Completed user stories US 01.04.03, US 02.02.02, US 02.02.03
+- Danielle:
+  *
+- Samantha:
+  * 
+- Vanya:
+  * 
+  
+### What's Next
+- Angelo:
+  * 
+- Naima:
+  * Creating tests and editing UML + UI
+- Zenon:
+  *
+- Danielle:
+  * 
+- Samantha:
+  * 
+- Vanya:
+  * 
+### Questions We Have
+
