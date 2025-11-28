@@ -149,7 +149,7 @@
 - Danielle:
   * 
 - Samantha:
-  * bug fixes for US 03.08.01
+  * bug fixes for US 03.08.01 and US 03.06.01
 - Vanya:
   * 
 ### Questions We Have
