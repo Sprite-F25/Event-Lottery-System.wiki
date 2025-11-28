@@ -104,7 +104,7 @@
 - Danielle:
   *
 - Samantha:
-  * 
+  * polishing code
 - Vanya:
   * Polishing of code, ensuring no commented code is present 
   
@@ -118,7 +118,7 @@
 - Danielle:
   * 
 - Samantha:
-  * 
+  * user stories US 03.03.01, US 03.06.01, US 03.08.01
 - Vanya:
   * Working on user stories: 01.06.01, 02.01.01, 02.01.04
 ### Questions We Have
@@ -135,7 +135,7 @@
 - Danielle:
   *
 - Samantha:
-  * 
+  * user stories US 03.03.01, US 03.06.01, US 03.08.01
 - Vanya:
   * 
   
@@ -149,7 +149,7 @@
 - Danielle:
   * 
 - Samantha:
-  * 
+  * bug fixes for US 03.08.01
 - Vanya:
   * 
 ### Questions We Have
