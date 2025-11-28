@@ -127,7 +127,7 @@
 # Meeting Minutes - November 27, 2025
 ### What We've Been Working On
 - Angelo:
-  *
+  * completed resolving feedback given from part 3 demo and user stories assigned 
 - Zenon:
   * 03.02.01, 03.05.01, 03.07.01
 - Naima:
@@ -141,7 +141,7 @@
   
 ### What's Next
 - Angelo:
-  * 
+  * creating a to do list for finalizing app and creating a plan for presentation 
 - Naima:
   * Creating tests and editing UML + UI
 - Zenon:
