@@ -98,7 +98,7 @@
 - Angelo:
   * Polishing of code, ensuring no commented out code is present for part 4 and some bug fixes regarding nullpointer exceptions
 - Zenon:
-  * 
+  * bug fixes
 - Naima:
   * Polishing of code
 - Danielle:
@@ -114,7 +114,7 @@
 - Naima:
   * Working on user stories: US 01.04.03, US 02.02.02, US 02.02.03
 - Zenon:
-  *
+  * 03.02.01, 03.05.01, 03.07.01
 - Danielle:
   * 
 - Samantha:
@@ -129,7 +129,7 @@
 - Angelo:
   *
 - Zenon:
-  * 
+  * 03.02.01, 03.05.01, 03.07.01
 - Naima:
   * Completed user stories US 01.04.03, US 02.02.02, US 02.02.03
 - Danielle:
@@ -145,7 +145,7 @@
 - Naima:
   * Creating tests and editing UML + UI
 - Zenon:
-  *
+  * Finishing 03.02.01, 03.05.01, 03.07.01 and testing them + updating UI and UML
 - Danielle:
   * 
 - Samantha:
