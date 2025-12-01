@@ -137,7 +137,7 @@
 - Samantha:
   * user stories US 03.03.01, US 03.06.01, US 03.08.01
 - Vanya:
-  * 
+  * 01.06.01, 02.01.01, 02.01.04
   
 ### What's Next
 - Angelo:
@@ -151,6 +151,6 @@
 - Samantha:
   * bug fixes for US 03.08.01 and US 03.06.01
 - Vanya:
-  * 
+  * 01.06.01, 02.01.01, 02.01.04
 ### Questions We Have
 
