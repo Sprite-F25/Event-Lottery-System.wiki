@@ -102,7 +102,7 @@
 - Naima:
   * Polishing of code
 - Danielle:
-  *
+  * Not Present
 - Samantha:
   * polishing code
 - Vanya:
@@ -116,7 +116,7 @@
 - Zenon:
   * 03.02.01, 03.05.01, 03.07.01
 - Danielle:
-  * 
+  * US 02.04.01, US 02.04.02, US 02.06.05
 - Samantha:
   * user stories US 03.03.01, US 03.06.01, US 03.08.01
 - Vanya:
@@ -147,7 +147,7 @@
 - Zenon:
   * Finishing 03.02.01, 03.05.01, 03.07.01 and testing them + updating UI and UML
 - Danielle:
-  * Adding UI Elements to event details pages and cleaning up code
+  * Adding UI Elements to event details pages and cleaning up code, testing images
 - Samantha:
   * bug fixes for US 03.08.01 and US 03.06.01
 - Vanya:
