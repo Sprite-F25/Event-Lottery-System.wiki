@@ -5,12 +5,14 @@
 - Danielle: Started UI mockup
 - Zenon: Catch-up on backlog/User stories (was away Sunday for meeting)
 - Vanya: Migrated and edited user stories into backlog
+- Samantha: product backlog
 
 ### What's Next
 - Naima: Working on UI mockups
 - Angelo: UI draft
 - Zenon: UI mockup
 - Vanya: working on UI mockups
+- Samantha: working on UML
 ### Questions We Have
 - Does the organizer send notifications to the users or does the system handle this?
 
@@ -21,7 +23,7 @@
    - Event Screens
 - Vanya: UI mockups
   - Filter, map and manage events (organizer and user screens)
-
+- Samantha: UI mockups (admin screens)
 - Zenon: UI mockups
   - Profile and manage users
 ### What's Next
@@ -41,6 +43,10 @@
   * Discussed UI and backend implementation
 - Naima:
   * Front end for ViewEntrants and EventsList pages
+- Samantha:
+* xml for some admin screens
+
+
 
 
 - Zenon:
