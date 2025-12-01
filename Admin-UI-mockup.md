@@ -1,1 +1,1 @@
-![Administrators](https://github.com/user-attachments/assets/346f3351-9df2-40d6-a0f2-5ab133dabc2b)
+![Administrators](https://github.com/user-attachments/assets/d74afa86-9ae2-4e2c-be20-4a34b35c19dc)
