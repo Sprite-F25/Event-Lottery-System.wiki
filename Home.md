@@ -19,8 +19,8 @@
 * [entrant UI mockup](https://github.com/Sprite-F25/Sprite-EventLotterySystem/wiki/User-entrant-UI-mockup)
 
 ## Project Part 4
+* [User Interface Mockup](https://github.com/Sprite-F25/Sprite-EventLotterySystem/wiki/User-Interface-Mockup)
 * [UML Diagram](https://github.com/Sprite-F25/Sprite-EventLotterySystem/wiki/UML-Diagram)
 * [admin UI mockup](https://github.com/Sprite-F25/Sprite-EventLotterySystem/wiki/Admin-UI-mockup)
 * [organizer UI mockup](https://github.com/Sprite-F25/Sprite-EventLotterySystem/wiki/Organizers-UI-mockup)
 * [entrant UI mockup](https://github.com/Sprite-F25/Sprite-EventLotterySystem/wiki/User-entrant-UI-mockup)
-* [User Interface Mockup](https://github.com/Sprite-F25/Sprite-EventLotterySystem/wiki/User-Interface-Mockup)
