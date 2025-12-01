@@ -1,1 +1,1 @@
-![Organizers](https://github.com/user-attachments/assets/66ab9dc6-5b1f-4805-a61c-a4be6ccf59a7)
+![Organizers (1)](https://github.com/user-attachments/assets/ed50216c-7567-4414-9fcb-de49beda8531)
