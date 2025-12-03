@@ -157,6 +157,6 @@
 - Samantha:
   * bug fixes for US 03.08.01 and US 03.06.01
 - Vanya:
-  * 01.06.01, 02.01.01, 02.01.04
+  * 01.06.01, 02.01.01, 02.01.04 -> fixing bugs in QR code scanner, testing, javadocs. Planning the presentation
 ### Questions We Have
 
